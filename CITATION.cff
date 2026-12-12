@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use these verified IEEE-754 FP32 neural-activation Boolean circuits, please cite this repository."
+title: "IEEE-754 Binary32 (FP32) Neural Activation Zero-NOT Boolean Circuits (tanh, sigmoid, SiLU, GELU)"
+authors:
+  - name: "VerifyHash"
+license: MIT
+repository-code: "https://github.com/verifyhash/ieee754-fp32-activation-boolean-circuits"

@@ -1,0 +1,27 @@
+{
+  "title": "IEEE-754 Binary32 (FP32) Neural Activation Zero-NOT Boolean Circuits (tanh, sigmoid, SiLU, Exact GELU \u2014 Exhaustively Proven <= 1 ULP on All 2^32 Inputs)",
+  "upload_type": "software",
+  "description": "Eight verified zero-NOT {AND, XOR, XNOR} Boolean circuits for IEEE-754 binary32 (FP32) neural activations: tanh, sigmoid, SiLU (Swish), and exact erf-based GELU (min_and and min_ad Pareto profiles). Direct single-circuit fixed-point constructions achieve 3.25x-3.47x fewer AND gates and 3.79x-4.74x shallower AND-depth than ABY floating-point composition, with every circuit exhaustively proven <= 1 ULP across all 2^32 = 4,294,967,296 float32 inputs (34,359,738,368 total circuit evaluations) via the bundled C/OpenMP verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash Research"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "IEEE-754",
+    "FP32",
+    "neural activations",
+    "GELU",
+    "SiLU",
+    "Swish",
+    "sigmoid",
+    "tanh",
+    "privacy-preserving machine learning",
+    "Boolean circuits",
+    "secure multi-party computation",
+    "AND-depth",
+    "exhaustive verification"
+  ]
+}
